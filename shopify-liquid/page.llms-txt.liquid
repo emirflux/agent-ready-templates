@@ -1,0 +1,13 @@
+{%- layout none -%}
+# {{ shop.name }}
+
+> {{ shop.description | default: "Official storefront index for AI readers." }}
+
+## Collections
+{%- for collection in collections limit: 15 %}
+- [{{ collection.title }}]({{ shop.url }}{{ collection.url }}): {{ collection.products_count }} products
+{%- endfor %}
+
+## Policies
+- [Shipping]({{ shop.url }}/policies/shipping-policy)
+- [Refunds]({{ shop.url }}/policies/refund-policy)

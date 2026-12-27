@@ -1,0 +1,19 @@
+{
+  "name": "Example Store Agent",
+  "description": "Public read-only catalog and support discovery card.",
+  "url": "https://example.com",
+  "version": "1.0.0",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false
+  },
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "catalog-search",
+      "name": "Catalog Search",
+      "description": "Find products by category, spec, and price range."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+# Example robots.txt separating AI search/citation bots from bulk training crawlers.
+# IMPORTANT: Ensure your CDN/WAF rules match this policy.
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /checkout/
+
+# Allow live AI search / user-requested fetch bots
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Optional: uncomment if you want to opt out of model training crawlers
+# User-agent: GPTBot
+# Disallow: /
+
+Sitemap: https://example.com/sitemap.xml

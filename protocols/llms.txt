@@ -1,0 +1,13 @@
+# Your Product / Store Name
+
+> Concise one-sentence summary of what you offer, pricing model, and target audience.
+
+## Docs & API
+- [Quickstart](https://example.com/docs/quickstart): 5-minute setup guide
+- [API Reference](https://example.com/docs/api): Endpoints, auth, and rate limits
+- [OpenAPI Spec](https://example.com/openapi.json): Machine-readable schema
+
+## Commerce & Policies
+- [Products](https://example.com/products): Full catalog and live pricing
+- [Pricing](https://example.com/pricing): Plans and billing details
+- [Shipping & Refunds](https://example.com/policies): Return window and regions
